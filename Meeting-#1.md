@@ -1,6 +1,6 @@
-September 10th
-Separated into in-class for paper prototyping, and after class meeting
-Attendance:
+September 10th<br>
+Separated into in-class for paper prototyping, and after class meeting<br>
+### Attendance:
 - [ ] Lucia (communicated through discord about missing availability)
 - [x] Ky
 - [x] Nour
